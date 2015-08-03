@@ -12,7 +12,7 @@ A typical workflow starts with a menu item linking to the search task of a certa
 ##Pages
 The framework defines 5 types of pages. One for each of the above mentioned task. These pages hold View components implemented by the HoudahViewComponents framework. To these Views, the pages are controllers. The actual responsibilities of a controller are however delegated to separate controller objects. There is a 1-1 relationship between a page and such a controller object. This technical artifact allows for the sharing and reuse of a single WOD amongst several controller classes.
 
-Controllers
+#Controllers
 The HoudahControlComponents implements controllers for the common tasks. These controllers are designed to handle the typical behavior of a CRUD (Create – Read – Update – Delete) application. They provide sensible behavior for workflow and error management.
 
 The controllers in the HoudahControlComponents framework are declared abstract. In order to use them one needs to create concrete subclasses. Typically such subclasses need to implement a method creating Descriptors appropriate for the use with objects of a given entity. If you were to create an application using HoudahControlComponents you would implement concrete subclasses of all controllers for each entity in your model. Obviously you would much rather use the implementations provided by HoudahAgileComponents. The possibility of creating custom controllers by directly subclassing the controllers however remains. When only minor customization is needed (e.g. addition of an action) you would again rather subclass a HoudahAgileComponent controller. To create a wildly customized component you could subclass AbstractPageController and provide your own controllerComponentName().

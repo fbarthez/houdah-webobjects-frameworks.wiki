@@ -1,4 +1,4 @@
-#HoudahViewComponents
+#Houdah View Components
 
 The Houdah frameworks are designed with strict Model-View-Controller principles in mind. In the presentation layers, WebObjects already takes care of separating view from controller by using several distinct files to declare a single component. The .wod bundle specializes in the view aspects. The corresponding Java class contains mostly controller code. The Houdah frameworks take this a step further by recognizing that some strictly view code can pollute the component’s Java class. We add another layer of separation by distinguishing between components which act as views and components which act as controllers.
 

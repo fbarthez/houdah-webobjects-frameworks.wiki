@@ -4,27 +4,29 @@ You may have various approaches to the Houdah WebObjects Frameworks. Our favorit
 
 The below chapters should give some pointers on where to start. This varies depending on your planned use of the frameworks.
 
-Adopting the frameworks and their architecture
+##Adopting the frameworks and their architecture
 Quick-start: shortest way to a running application
 Please check the HoudahMovies project. It is the demo application which ultimately should demo most of the project's features. As of this writing it only demos the creation of a plain HoudahAgileComponents application. This is already a good place to start.
 
 In the future HoudahMovies should demo the creation of custom controllers, views and cells. It should also demo lower level features such as rule based validation, query blessing, message localization,... Please feel free to experiment and contribute!
 
-Understanding the architecture
+##Understanding the architecture
 The Houdah frameworks are layered in the same way as are Apple's WebObjects frameworks. A lower level layer only depends on the matching Apple framework and on the layers below it. The order of dependancies is roughly as follows:
 
-HoudahFoundation
-HoudahEOControl
-HoudahRuleEngine
-HoudahEOAccess
-HoudahMessages
-HoudahEOValidation
-HoudahQueryBlessing
-HoudahAuditTrail
-HoudahAppServer (depends only on Foundation, Control and AppServer layers)
-HoudahViewComponents (does not depend on EOControl, EOAccess, Validation, QueryBlessing, …)
-HoudahControlComponents (does not depend on EOAccess, Validation, QueryBlessing, …)
-HoudahAgileComponents
+ * HoudahFoundation
+ * HoudahEOControl
+ * HoudahRuleEngine
+ * HoudahEOAccess
+ * HoudahMessages
+ * HoudahEOValidation
+ * HoudahQueryBlessing
+ * HoudahAuditTrail
+ * HoudahAppServer (depends only on Foundation, Control and AppServer layers)
+ * HoudahViewComponents (does not depend on EOControl, EOAccess, Validation, QueryBlessing, …)
+ * HoudahControlComponents (does not depend on EOAccess, Validation, QueryBlessing, …)
+ * HoudahAgileComponents
+
+
 Borrowing code
 
 You may safely use code from any layer provided you link against all layers it depends on. You however do not need to use or even link to higher up layers.

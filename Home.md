@@ -13,18 +13,18 @@ In the future HoudahMovies should demo the creation of custom controllers, views
 ##Understanding the architecture
 The Houdah frameworks are layered in the same way as are Apple's WebObjects frameworks. A lower level layer only depends on the matching Apple framework and on the layers below it. The order of dependancies is roughly as follows:
 
- * HoudahFoundation
- * HoudahEOControl
- * HoudahRuleEngine
- * HoudahEOAccess
- * HoudahMessages
- * HoudahEOValidation
+ * [Houdah Foundation](https://github.com/fbarthez/houdah-webobjects-frameworks/wiki/Houdah-Foundation)
+ * [Houdah EOControl](https://github.com/fbarthez/houdah-webobjects-frameworks/wiki/Houdah-EOControl)
+ * [Houdah Rule Engine](https://github.com/fbarthez/houdah-webobjects-frameworks/wiki/Houdah-Rule-Engine)
+ * [Houdah EOAccess](https://github.com/fbarthez/houdah-webobjects-frameworks/wiki/Houdah-EOAccess)
+ * [Houdah Messages](https://github.com/fbarthez/houdah-webobjects-frameworks/wiki/Houdah-Messages)
+ * [Houdah EOValidation](https://github.com/fbarthez/houdah-webobjects-frameworks/wiki/Houdah-EOValidation)
  * HoudahQueryBlessing
- * HoudahAuditTrail
- * HoudahAppServer (depends only on Foundation, Control and AppServer layers)
- * HoudahViewComponents (does not depend on EOControl, EOAccess, Validation, QueryBlessing, …)
- * HoudahControlComponents (does not depend on EOAccess, Validation, QueryBlessing, …)
- * HoudahAgileComponents
+ * [Houdah Audit Trail](https://github.com/fbarthez/houdah-webobjects-frameworks/wiki/Houdah-Audit-Trail)
+ * [Houdah AppServer](https://github.com/fbarthez/houdah-webobjects-frameworks/wiki/Houdah-App-Server) (depends only on Foundation, Control and AppServer layers)
+ * [Houdah ViewComponents](https://github.com/fbarthez/houdah-webobjects-frameworks/wiki/Houdah-View-Components) (does not depend on EOControl, EOAccess, Validation, QueryBlessing, …)
+ * [Houdah ControlComponents](https://github.com/fbarthez/houdah-webobjects-frameworks/wiki/Houdah-Control-Components) (does not depend on EOAccess, Validation, QueryBlessing, …)
+ * [Houdah AgileComponents](https://github.com/fbarthez/houdah-webobjects-frameworks/wiki/Houdah-Agile-Components)
 
 
 #Borrowing code

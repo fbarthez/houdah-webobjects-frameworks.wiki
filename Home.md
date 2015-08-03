@@ -27,7 +27,7 @@ The Houdah frameworks are layered in the same way as are Apple's WebObjects fram
  * HoudahAgileComponents
 
 
-Borrowing code
+#Borrowing code
 
 You may safely use code from any layer provided you link against all layers it depends on. You however do not need to use or even link to higher up layers.
 
